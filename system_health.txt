@@ -1,0 +1,19 @@
+=====================================
+Raport Sanatate Sistem
+=====================================
+
+[1] Curatare cache APT...
+Cache curatat
+
+[2] Verificare pachete broken...
+Pachete broken gasite:
+The following packages have been unpacked but not yet configured.
+They must be configured using dpkg --configure or the configure
+menu option in dselect for them to work:
+ fortune-mod          provides fortune cookies on demand
+
+[3] Verificare dependente...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+
